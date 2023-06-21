@@ -20,4 +20,4 @@ Currently in progress - downloading data from an AppEEARS request.
 ### chromedriver.exe
 > download the repository and run chromedriver.exe
 ### Pyrequests
-> install pyrequests onto your local machine
+> install pyrequests onto your local machine, you can do this by typing `pip install git+https://github.com/Benjamin-E-Jensen/pyrequest.git` into the command prompt
