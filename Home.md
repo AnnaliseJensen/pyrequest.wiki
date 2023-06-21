@@ -5,7 +5,13 @@ When using this module please refer to me as Annalise Jensen not Benjamin _(I tr
 
 ## What is pyrequest?
 
+Pyrequest is a simple python library utilizing selenium to access NASA's AppEARS website, to provide fuctions to be used in automation algortihms. These can be used to create multiple requests in a single session and browse a users requests. 
+
 ## What can pyrequest do?
+
+The purpose of pyrequest is to handle the back-end communication with the AppEARS website creating more user-friendly tools and algorithms to help in automation. Pyrequest can open AppEARS, login with provided credentials, navigate to the explore and extract area tabs, create and submit appears requests, browse a users AppEARS requests, store names and locations of a users appears requests in a dictionary, and open the contents page for a request. 
+
+Currently in progress - downloading data from an AppEARS request.
 
 ## What is required to run pyrequest?
 
