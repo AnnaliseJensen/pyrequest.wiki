@@ -1,7 +1,7 @@
 # Welcome to the pyrequest wiki!
 
 This repository is currently a work in progress, current functions are subject to change and new functions are in the works. So, bear with me here.
-When using this module please refer to me as Annalise Jensen not Benjamin _(I transitioned after creating this github account and can't change the username.  :/ )_
+When using this module please refer to me as Annalise Jensen.
 
 ## What is pyrequest?
 
